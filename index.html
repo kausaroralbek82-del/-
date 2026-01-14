@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>3 Column Preview Card</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&family=Lexend+Deca&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              heading: ["Big Shoulders Display", "cursive"],
+              body: ["Lexend Deca", "sans-serif"],
+            },
+            colors: {
+              sedan: "hsl(31, 77%, 52%)",
+              suv: "hsl(184, 100%, 22%)",
+              luxury: "hsl(179, 100%, 13%)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="min-h-screen flex items-center justify-center bg-gray-100 px-6">
+    <div
+      class="container flex flex-col md:flex-row rounded-xl overflow-hidden max-w-4xl text-white"
+    >
+      <div class="box1 bg-sedan p-8 md:p-12 flex flex-col gap-6 md:gap-8">
+        <img src="images/icon-sedans.svg" class="w-12 md:w-14" />
+        <h1 class="font-heading text-3xl md:text-4xl">SEDANS</h1>
+        <p class="font-body text-sm opacity-70 leading-6">
+          Choose a sedan for its affordability and excellent fuel economy. Ideal
+          for cruising in the city or on your next road trip.
+        </p>
+        <button
+          class="mt-auto bg-white text-sedan px-6 py-3 rounded-full w-fit font-body border-2 border-white hover:bg-transparent hover:text-white transition"
+        >
+          Learn More
+        </button>
+      </div>
+
+      <div class="box2 bg-suv p-8 md:p-12 flex flex-col gap-6 md:gap-8">
+        <img src="images/icon-suvs.svg" class="w-12 md:w-14" />
+        <h1 class="font-heading text-3xl md:text-4xl">SUVS</h1>
+        <p class="font-body text-sm opacity-70 leading-6">
+          Take an SUV for its spacious interior, power, and versatility. Perfect
+          for your next family vacation and off-road adventures.
+        </p>
+        <button
+          class="mt-auto bg-white text-suv px-6 py-3 rounded-full w-fit font-body border-2 border-white hover:bg-transparent hover:text-white transition"
+        >
+          Learn More
+        </button>
+      </div>
+
+      <div class="box3 bg-luxury p-8 md:p-12 flex flex-col gap-6 md:gap-8">
+        <img src="images/icon-luxury.svg" class="w-12 md:w-14" />
+        <h1 class="font-heading text-3xl md:text-4xl">LUXURY</h1>
+        <p class="font-body text-sm opacity-70 leading-6">
+          Cruise in the best car brands without the bloated prices. Enjoy the
+          enhanced comfort of a luxury rental and arrive in style.
+        </p>
+        <button
+          class="mt-auto bg-white text-luxury px-6 py-3 rounded-full w-fit font-body border-2 border-white hover:bg-transparent hover:text-white transition"
+        >
+          Learn More
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
